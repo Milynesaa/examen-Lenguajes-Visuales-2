@@ -57,9 +57,9 @@ dotnet run
 ```
 
 La API estará disponible en:
-- HTTP: `http://localhost:5000`
-- HTTPS: `https://localhost:5001`
-- Swagger UI: `https://localhost:5001/swagger`
+- HTTP: `http://localhost:8081`
+- HTTPS: `https://localhost:8080`
+- Swagger UI: `https://localhost:8081/swagger`
 
 ## Datos de Prueba
 
